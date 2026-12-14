@@ -238,6 +238,7 @@ h1 span { color: var(--teal); }
 .journal .journey-intro img { flex: 0 0 44px; }
 .journal .journey-intro p { line-height: 1.45; }
 .journal .journey-intro p::before { top: 17px; }
+.journal .journey-intro + .byline { margin-top: 16px; }
 .journal .story-description { margin: 6px 0 0; color: var(--muted); font-size: .8rem; }
 .journey-page .hero-screens.journey-phones { width: 100%; min-height: clamp(280px, 35vw, 442px); position: relative; padding: 0; overflow: clip; background: radial-gradient(ellipse at 56% 37%, #faf8dd, #e1eddf 56%, #c7ded2); }
 .journey-phones .image-trigger { position: absolute; top: 8%; left: 24%; width: 36%; border: clamp(3px,.5vw,7px) solid #27342e; border-radius: 13px; transform: rotate(-9deg); z-index: 1; box-shadow: 0 12px 26px #142a2533; }
