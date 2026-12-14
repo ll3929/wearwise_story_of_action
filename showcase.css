@@ -90,6 +90,7 @@ h1 em { color: var(--teal); font-weight: 400; }
 .reflection { display: grid; grid-template-columns: 1.2fr .8fr; gap: 22px; }
 .next { padding: 17px; border-radius: 14px; background: var(--mint); align-self: start; }
 .next p { margin-top: 6px; }
+.next ul { font-size: calc(1em - 2px); }
 .source-note { font-size: .75rem; padding-top: 6px; border-top: 1px solid #bdcfc1; }
 footer { padding: 16px 0 26px; border-top: 1px solid var(--line); display: flex; gap: 12px; align-items: baseline; color: var(--muted); font-size: .79rem; }
 footer strong { color: var(--ink); font: bold 1.16rem var(--serif); }
