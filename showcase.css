@@ -512,7 +512,18 @@ html { scroll-padding-top: var(--masthead-height); }
 .evidence-note { margin-top: 14px; padding: clamp(13px, 2vw, 21px); border: 1px solid var(--line); border-radius: 15px; background: var(--surface); }
 .evidence-note p { margin-top: 7px; max-width: 76ch; font-size: .88rem; }
 
-.intro-media { display: flex; flex-direction: column; align-self: stretch; justify-content: space-between; min-width: 0; gap: 14px; }
+.intro-media { display: flex; flex-direction: column; align-self: start; min-width: 0; gap: 14px; }
 .walkthrough-player { display: block; position: relative; min-height: 0; padding: 0; aspect-ratio: 16 / 9; }
 .walkthrough-player iframe { position: absolute; inset: 0 auto 0 -1px; display: block; width: calc(100% + 2px); height: 100%; }
 .walkthrough-tip { margin: 0; }
+
+@media (min-width: 900px) {
+  #overview.hero { grid-template-rows: repeat(5, auto); row-gap: 0; }
+  #overview .hero-copy, #overview .intro-media {
+    display: grid; grid-row: 1 / span 5; grid-template-rows: subgrid; align-self: stretch; row-gap: 0;
+  }
+  #overview .hero-copy { grid-column: 1; }
+  #overview .intro-media { grid-column: 2; }
+  #overview .walkthrough-player { grid-row: 2 / 4; margin-top: 18px; aspect-ratio: auto; }
+  #overview .walkthrough-tip { grid-row: 4 / 6; align-self: start; margin-top: 14px; }
+}
