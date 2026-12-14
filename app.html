@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#f7f5ea">
   <title>Wearwise</title>
   <link rel="icon" href="assets/app-icon.png">
-  <link rel="stylesheet" href="showcase.css?v=home-screen-fit">
+  <link rel="stylesheet" href="showcase.css?v=explore-cloe-note">
   <script src="showcase.js?v=actions-menu" defer></script>
   <script src="image-viewer.js?v=preserve-links" defer></script>
 </head>
@@ -30,6 +30,7 @@
           <a href="#field-test">Field Test</a>
           <a href="#the-app">The App</a>
           <a href="#example-flow">Example Flow</a>
+          <a href="#shopping-with-a-friend">Example Scenario</a>
           <a href="#reflection">Reflection</a>
         </nav>
       </aside>
@@ -89,11 +90,14 @@
             <figure class="iteration"><img src="assets/ranks-iterations.png" alt="Ranks, profiles, milestones, and achievement interaction designs" loading="lazy"><figcaption><h3>My Studio → Ranks</h3><p>We traded companion outfits for weekly friend rankings, milestones, and achievements. Sharing and advice tied the social features to actual garment decisions.</p></figcaption></figure>
             <figure class="iteration"><img src="assets/globe-iterations.png" alt="News Globe map zoom and article screen adjustments" loading="lazy"><figcaption><h3>News Globe</h3><p>The illustrated map was heavy and hard to read at different zoom levels. We switched to a lighter SVG and prepared a collection of source-linked stories.</p></figcaption></figure>
           </div>
-          <article class="evidence-note">
-            <h3>When Explore can’t verify a claim</h3>
-            <p>Explore checks the original source and explains what the claim covers, whether it applies to a brand, its parent company, or a specific project. If the search doesn’t turn up a usable source, Explore can show a previously checked source when one is available.</p>
-            <p>If there’s still no verified result, Explore says so plainly: <strong>“We couldn’t find a verified result. Please try again later.”</strong> If the analysis service is temporarily rate-limited, the app shows a separate message and asks the user to try again shortly.</p>
-          </article>
+          <aside class="cloe-note evidence-note" aria-label="Cloe explains how Explore checks claims">
+            <img src="assets/cloe.png" alt="" width="44" height="44">
+            <div class="cloe-bubble">
+              <h3>When Explore can’t verify a claim</h3>
+              <div>Explore checks the original source to see whether a claim applies to a brand, its parent company, or a specific project. If the search comes up short, Explore can show a source we’ve already checked when one is available.</div>
+              <div>If we still can’t verify the claim, Explore says so. If the analysis service is temporarily rate-limited, you’ll see a separate message asking you to try again shortly.</div>
+            </div>
+          </aside>
         </section>
 
         <section class="chapter" id="field-test" aria-labelledby="test-title">
@@ -144,8 +148,8 @@
           </div>
           <div class="feature-grid">
             <article class="feature"><div class="feature-art"><img src="assets/analysis.png" alt="Garment analysis result" loading="lazy"><img src="assets/explore.png" alt="Explore card showing a brand claim and open questions" loading="lazy"></div><div class="feature-copy"><h3>Analysis</h3><p>Start with garment and label photos or a product URL. Review materials and sustainability insights, check the original source and evidence gaps in Explore, then save or pass the item.</p></div></article>
-            <article class="feature"><div class="feature-art"><img src="assets/journey.png" alt="My Journey daily tasks and reflection screen" loading="lazy"></div><div class="feature-copy"><h3>My Journey</h3><p>Track daily tasks, log a mood, and write a short reflection. The calendar and longer-term reviews let you revisit your actions and notes.</p></div></article>
-            <article class="feature ranks"><div class="feature-art"><img src="assets/ranks.png" alt="Weekly friends leaderboard with XP" loading="lazy"><img src="assets/profile.png" alt="Profile with milestones, XP history, and achievements" loading="lazy"></div><div class="feature-copy"><h3>Ranks</h3><p>See how your weekly XP compares with friends. Milestones track days active, stories read, garments analyzed, and items passed. Special achievements mark actions such as finishing first, keeping a reflection habit, or replying to an advice request.</p><p>Mutual followers can share a garment analysis or ask for advice.</p></div></article>
+            <article class="feature"><div class="feature-art"><img src="assets/journey.png" alt="My Journey daily tasks and reflection screen" loading="lazy"></div><div class="feature-copy"><h3>My Journey</h3><p>Track daily tasks, log a mood, and write a short reflection. The calendar and longer-term reviews let you revisit your actions and notes. XP earned from daily tasks counts toward your weekly total in <a href="#ranks-feature">Ranks</a>.</p></div></article>
+            <article class="feature ranks" id="ranks-feature"><div class="feature-art"><img src="assets/ranks.png" alt="Weekly friends leaderboard with XP" loading="lazy"><img src="assets/profile.png" alt="Profile with milestones, XP history, and achievements" loading="lazy"></div><div class="feature-copy"><h3>Ranks</h3><p>See how your weekly XP compares with friends. Milestones track days active, stories read, garments analyzed, and items passed. Special achievements mark actions such as finishing first, keeping a reflection habit, or replying to an advice request.</p><p>Mutual followers can share a garment analysis or ask for advice.</p></div></article>
             <article class="feature"><div class="feature-art"><img src="assets/globe.png" alt="News Globe interactive map and story list" loading="lazy"></div><div class="feature-copy"><h3>News Globe</h3><p>Zoom into the map, select a region, and read curated stories about the fashion industry. Each story includes a path to its original source.</p></div></article>
           </div>
         </section>
@@ -166,6 +170,36 @@
           </div>
         </section>
 
+        <section class="chapter friend-flow" id="shopping-with-a-friend" aria-labelledby="friend-flow-title">
+          <div class="chapter-head">
+            <p class="eyebrow"><span aria-hidden="true"></span> Example Scenario</p>
+            <h2 id="friend-flow-title">Shopping with a friend</h2>
+          </div>
+          <aside class="cloe-note" aria-label="A tip from Cloe">
+            <img src="assets/cloe.png" alt="" width="44" height="44">
+            <p>Shopping together? One of you can analyze the garment and share the result. Still unsure? Ask a friend what they think.</p>
+          </aside>
+          <p>You can share an analysis or ask for advice with friends you follow who also follow you back.</p>
+          <div class="friend-scenarios">
+            <article class="friend-scenario">
+              <h3>Share an analysis</h3>
+              <p>Tap Share on the Analysis screen. Your friend can open the garment’s analysis from the Shares tab in their Inbox.</p>
+              <div class="friend-screens">
+                <figure><img src="assets/friend-share-send.jpg" alt="Share analysis form with a friend search and optional message" loading="lazy"><figcaption>Send from Analysis</figcaption></figure>
+                <figure><img src="assets/friend-share-inbox.jpg" alt="Shared analysis opened in the Inbox with a link to the analysis" loading="lazy"><figcaption>Receive in Inbox → Shares</figcaption></figure>
+              </div>
+            </article>
+            <article class="friend-scenario">
+              <h3>Still can’t decide? Ask for advice</h3>
+              <p>Ask a specific question from the Decision screen. Your friend gets one reply per request. Wearwise doesn’t have a chat thread.</p>
+              <div class="friend-screens">
+                <figure><img src="assets/friend-advice-send.jpg" alt="Advice request form on the Decision screen" loading="lazy"><figcaption>Ask from Your Decision</figcaption></figure>
+                <figure><img src="assets/friend-advice-inbox.jpg" alt="Advice request and its reply displayed in the Inbox" loading="lazy"><figcaption>Reply in Inbox → Advice</figcaption></figure>
+              </div>
+            </article>
+          </div>
+        </section>
+
         <section class="chapter reflection" id="reflection" aria-labelledby="reflection-title">
           <div>
             <p class="eyebrow"><span></span> Reflection &amp; next steps</p>
@@ -174,7 +208,11 @@
           </div>
           <div class="next">
             <h3>What we’d try next</h3>
-            <p>Refresh News Globe monthly and follow up with users to see how their in-app choices relate to what they actually buy.</p>
+            <ul>
+              <li>Refresh News Globe every two weeks and keep the latest verified stories available if the news API fails.</li>
+              <li>Let users bookmark useful findings and brand claims in Explore so they can revisit the evidence later.</li>
+              <li>Partner with local community groups to introduce Wearwise and invite more people to try it.</li>
+            </ul>
             <p class="source-note">Design principle: educated action through everyday decisions. Birmingham &amp; Calabrese Barton (2014).</p>
           </div>
         </section>
