@@ -511,3 +511,8 @@ html { scroll-padding-top: var(--masthead-height); }
 
 .evidence-note { margin-top: 14px; padding: clamp(13px, 2vw, 21px); border: 1px solid var(--line); border-radius: 15px; background: var(--surface); }
 .evidence-note p { margin-top: 7px; max-width: 76ch; font-size: .88rem; }
+
+.intro-media { min-width: 0; }
+.walkthrough-player { min-height: 0; padding: 0; }
+.walkthrough-player iframe { display: block; }
+.walkthrough-tip { margin: 10px 0 0; }
