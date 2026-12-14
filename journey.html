@@ -8,9 +8,10 @@
   <title>Our Journey — Wearwise</title>
   <link rel="icon" href="assets/app-icon.png">
   <link rel="stylesheet" href="journey.css">
-  <link rel="stylesheet" href="showcase.css?v=background-alternating">
+  <link rel="stylesheet" href="showcase.css?v=classroom-photos">
   <script src="showcase.js?v=actions-menu" defer></script>
   <script src="image-viewer.js?v=preserve-links" defer></script>
+  <script src="classroom-photos.js" defer></script>
 </head>
 <body class="journey-page" id="top">
   <a class="skip-link" href="#background">Skip to the journal</a>
@@ -173,6 +174,19 @@
       <h2 id="classroom-engagement-title">Wearwise in the Classroom</h2>
       <p>During our class showcase, classmates signed up for Wearwise, followed us, and we followed them back. We also saw advice requests and replies arrive in the Inbox as people tried the app.</p>
       <p>Seeing those messages come in was one of the most rewarding moments of the project. Classmates used the social features to ask for a second opinion on a specific garment. It was exciting to see a shopping decision become a conversation through something we built.</p>
+      <div class="classroom-photos" role="group" aria-label="Photos from our Wearwise station">
+        <div class="classroom-photo-frame">
+          <div class="classroom-slide"><img src="journey-assets/classroom-station-1.webp" alt="Classmates gathered around the Wearwise station" loading="lazy"></div>
+          <div class="classroom-slide" hidden><img src="journey-assets/classroom-station-2.webp" alt="Classmates using their phones at the showcase table" loading="lazy"></div>
+          <div class="classroom-slide" hidden><img src="journey-assets/classroom-station-3.webp" alt="Classmates trying Wearwise together" loading="lazy"></div>
+          <div class="classroom-slide" hidden><img src="journey-assets/classroom-station-4.webp" alt="Laptop, phone, and garments at the Wearwise station" loading="lazy"></div>
+        </div>
+        <div class="classroom-photo-controls" hidden>
+          <button type="button" data-photo-step="-1" aria-label="Previous photo">←</button>
+          <span aria-live="polite">1 / 4</span>
+          <button type="button" data-photo-step="1" aria-label="Next photo">→</button>
+        </div>
+      </div>
     </div>
     <div class="classroom-inbox">
       <figure>
