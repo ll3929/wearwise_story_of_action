@@ -204,9 +204,10 @@ h1 span { color: var(--teal); }
 .journey-page .hero-screens { display: flex; align-items: center; gap: 9px; justify-content: center; padding: 17px; border-radius: 20px; background: var(--mint); }
 .journey-page .hero-screens img { width: 100%; height: auto; max-height: 400px; object-fit: contain; border-radius: 9px; }
 .journey-page .hero-screens .image-trigger { max-width: 41%; }
-.journal-footer { display: block; }
-.journal-footer .wrap { width: 100%; gap: 12px; }
-.journal-footer .brand { font: bold 1.2rem var(--serif); }
+.journal-footer { display: block; background: var(--paper); }
+.journal-footer .wrap { width: 100%; gap: 12px; flex-wrap: wrap; }
+.journal-footer a { margin-left: 0; }
+.journal-footer .brand { color: var(--ink); font: bold 1.2rem var(--serif); }
 @media(max-width: 690px) {
   .site-nav a { padding: 7px 9px; font-size: .78rem; }
   .wordmark img { width: 30px; height: 30px; }
