@@ -560,3 +560,19 @@ html { scroll-padding-top: var(--masthead-height); }
   #overview .walkthrough-player { grid-row: 2 / 4; margin-top: calc(18px + .15 * var(--overview-title-size)); aspect-ratio: auto; }
   #overview .walkthrough-tip { grid-row: 4 / 6; align-self: start; margin-top: 9px; }
 }
+
+.journal .classroom-engagement {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
+  gap: clamp(20px, 4vw, 48px);
+  align-items: start;
+}
+.journal .classroom-engagement p { margin: 16px 0 0; }
+.journal .classroom-inbox { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.journal .classroom-inbox figure { min-width: 0; margin: 0; }
+.journal .classroom-inbox img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.journal .classroom-inbox figcaption { margin-top: 7px; }
+@media (max-width: 860px) {
+  .journal .classroom-engagement { grid-template-columns: minmax(0, 1fr); }
+  .journal .classroom-inbox { max-width: 460px; }
+}
