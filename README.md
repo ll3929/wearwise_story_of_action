@@ -1,9 +1,8 @@
 # Wearwise Gallery Walk
 
-A static course showcase by Sammi Li and Lexin Li.
+A two-page course showcase by Sammi Li and Lexin Li.
 
-- Open `index.html` in a browser to preview the site.
-- Edit `index.html` for page content and `style.css` for the layout.
-- Edit `site.js` for the App walkthrough and image viewer. Keep the `assets` and `fonts` folders next to `index.html`.
+- `index.html` presents the app, its build process, the field test, and an example flow.
+- `journey.html` presents the team’s Story of Action, including the survey, shopping logs, secondhand fieldwork, and brand-claim case.
 
-For a local server, run `python3 -m http.server 8000` in this folder and open http://localhost:8000/.
+Serve this directory with `python3 -m http.server 8000` and open http://localhost:8000/ to preview both pages.
