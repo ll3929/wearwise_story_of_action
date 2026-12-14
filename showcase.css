@@ -248,7 +248,11 @@ h1 span { color: var(--teal); }
 .journal .background-finding { margin: clamp(18px, 3vw, 34px) 0 0; }
 .journal .background-finding p { max-width: 62ch; font-size: clamp(1.18rem, 2.1vw, 1.7rem); line-height: 1.38; letter-spacing: -.018em; }
 .journal .background-finding figcaption { margin-top: 7px; text-align: left; color: var(--muted); font-size: .86rem; }
-.journal .background-bridge { margin-top: clamp(23px, 3.8vw, 42px); }
+.journal .background-dialogue { margin-top: clamp(23px, 3.8vw, 42px); max-width: 76ch; }
+.journal .background-dialogue .cloe-note { align-items: flex-start; }
+.journal .background-dialogue img { flex: 0 0 44px; }
+.journal .background-dialogue .cloe-note p::before { top: 17px; }
+.journal .background-dialogue .background-shopper p { background: var(--surface); }
 .journal .mission-statement { margin-top: clamp(16px, 2.5vw, 27px); }
 .journal .framework-intro { margin: 17px 0 clamp(20px, 3vw, 34px); }
 .journal .readings { gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr)); }
