@@ -404,8 +404,9 @@ html { scroll-padding-top: var(--masthead-height); }
 .guide-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
 .guide-heading h2 { font-size: clamp(1.4rem, 3.2vw, 2.48rem); }
 .guide-close { border: 0; border-radius: 50%; background: var(--mint); width: 39px; height: 39px; flex: 0 0 39px; cursor: pointer; font: 25px/1 var(--sans); }
-.guide-qr-trigger { border: 0; background: var(--mint); color: var(--ink); cursor: pointer; font-family: inherit; margin: 14px 5px 0 0; }
-.guide-scroll-hint { margin: 10px 0 0; font-size: .78rem; color: var(--muted); }
+.guide-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 14px; }
+.guide-qr-trigger { border: 0; background: var(--mint); color: var(--ink); cursor: pointer; font-family: inherit; }
+.guide-scroll-hint { margin: 0 0 0 auto; padding-inline-end: 12px; text-align: right; font-size: .88rem; color: var(--teal); }
 .guide-qr { width: min(360px, calc(100% - 28px)); border: 0; border-radius: 18px; padding: 20px; background: var(--paper); color: var(--ink); text-align: center; }
 .guide-qr::backdrop { background: #15231fa3; }
 .guide-qr .guide-heading { align-items: center; text-align: left; }
@@ -413,13 +414,13 @@ html { scroll-padding-top: var(--masthead-height); }
 .guide-qr img { display: block; width: min(100%, 256px); height: auto; margin: 14px auto; }
 .guide-qr[open] { animation: guide-qr-enter .24s ease-out both; }
 .phone-guide[open] .guide-scroll-hint span { animation: guide-scroll-nudge .75s ease-in-out 3; }
-.guide-scroll-hint span { display: inline-block; margin-inline-start: 5px; color: var(--teal); }
+.guide-scroll-hint span { display: inline-block; margin-inline-start: 5px; font-size: 1.18em; font-weight: 700; }
 @keyframes guide-qr-enter {
   from { opacity: 0; transform: translateY(8px) scale(.96); }
   to { opacity: 1; transform: none; }
 }
 @keyframes guide-scroll-nudge {
-  50% { transform: translateX(7px); }
+  45% { transform: translateX(11px) scale(1.18); }
 }
 @media (prefers-reduced-motion: reduce) {
   .guide-qr[open], .phone-guide[open] .guide-scroll-hint span { animation: none; }
