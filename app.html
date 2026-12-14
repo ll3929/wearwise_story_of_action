@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#f7f5ea">
   <title>Wearwise</title>
   <link rel="icon" href="assets/app-icon.png">
-  <link rel="stylesheet" href="showcase.css?v=walkthrough-title-aligned">
+  <link rel="stylesheet" href="showcase.css?v=iphone-setup-qr">
   <script src="showcase.js?v=actions-menu" defer></script>
   <script src="image-viewer.js?v=preserve-links" defer></script>
 </head>
@@ -187,16 +187,31 @@
       <h2 id="phone-guide-title">Add Wearwise to your Home Screen</h2>
       <button class="guide-close" type="button" aria-label="Close iPhone setup" autofocus>×</button>
     </div>
-    <button class="pill guide-copy" type="button">Copy Wearwise link</button>
-    <span class="guide-copy-status" role="status"></span>
-    <ol class="guide-steps" tabindex="0" aria-label="Five setup steps. Scroll horizontally to see more.">
-      <li><div class="cloe-note"><img src="assets/cloe.png" alt="Cloe"><div class="cloe-bubble"><strong>Step 1 · Open in Safari</strong>Copy the link into Safari’s address bar and open it. Then tap the three-line menu on the left.</div></div><div class="guide-image guide-image-safari"><img class="guide-screen" src="assets/safari-open.jpg" alt="Wearwise in Safari, with its address bar and three-line menu highlighted" loading="lazy"><span class="guide-focus guide-address" aria-hidden="true"></span><span class="guide-focus guide-safari-menu" aria-hidden="true"></span></div></li>
+    <button class="pill guide-qr-trigger" type="button" aria-haspopup="dialog" aria-controls="wearwise-qr">Open QR code</button>
+    <p class="guide-scroll-hint" id="guide-scroll-hint">Scroll sideways to see all five steps and Cloe’s loading tip.</p>
+    <ol class="guide-steps" tabindex="0" aria-label="iPhone setup" aria-describedby="guide-scroll-hint">
+      <li><div class="cloe-note"><img src="assets/cloe.png" alt="Cloe"><div class="cloe-bubble"><strong>Step 1 · Open in Safari</strong>Scan the QR code or open Wearwise in Safari. Then tap the three-line menu on the left.</div></div><div class="guide-image guide-image-safari"><img class="guide-screen" src="assets/safari-open.jpg" alt="Wearwise in Safari, with its address bar and three-line menu highlighted" loading="lazy"><span class="guide-focus guide-address" aria-hidden="true"></span><span class="guide-focus guide-safari-menu" aria-hidden="true"></span></div></li>
       <li><div class="cloe-note"><img src="assets/cloe.png" alt="Cloe"><div class="cloe-bubble"><strong>Step 2 · Tap Share</strong>Open the menu beside Safari’s address bar and tap Share.</div></div><img class="guide-screen" src="assets/safari-share.jpg" alt="Safari menu with Share highlighted" loading="lazy"></li>
       <li><div class="cloe-note"><img src="assets/cloe.png" alt="Cloe"><div class="cloe-bubble"><strong>Step 3 · Add to Home Screen</strong>In the Share menu, scroll to Add to Home Screen and tap it.</div></div><img class="guide-screen" src="assets/safari-add.jpg" alt="Share sheet with Add to Home Screen highlighted" loading="lazy"></li>
       <li><div class="cloe-note"><img src="assets/cloe.png" alt="Cloe"><div class="cloe-bubble"><strong>Step 4 · Confirm</strong>Keep Open as Web App on if you see it, then tap Add.</div></div><img class="guide-screen" src="assets/safari-confirm.jpg" alt="Add to Home Screen confirmation with Open as Web App enabled" loading="lazy"></li>
       <li><div class="cloe-note"><img src="assets/cloe.png" alt="Cloe"><div class="cloe-bubble"><strong>Step 5 · Open Wearwise</strong>Find the W icon on your Home Screen and tap it whenever you want to use Wearwise.</div></div><div class="guide-image"><img class="guide-screen" src="assets/safari-home.jpg" alt="iPhone Home Screen with the Wearwise icon and label highlighted" loading="lazy"></div></li>
+      <li>
+        <div class="cloe-note">
+          <img src="assets/cloe.png" alt="Cloe">
+          <div class="cloe-bubble"><strong>Still loading?</strong>If you open Wearwise the next day, you may see this Render screen while the app wakes up. That’s normal. Leave the page open until Wearwise loads.</div>
+        </div>
+        <img class="guide-screen" src="assets/render-loading.jpg" alt="Render’s Application Loading screen showing the service waking up" loading="lazy">
+      </li>
     </ol>
   </dialog>
-  <script src="phone-guide.js" defer></script>
+  <dialog class="guide-qr" id="wearwise-qr" aria-labelledby="guide-qr-title">
+    <div class="guide-heading">
+      <h2 id="guide-qr-title">Scan to open Wearwise</h2>
+      <form method="dialog"><button class="guide-close" aria-label="Close QR code" autofocus>×</button></form>
+    </div>
+    <img src="assets/wearwise-app-qr.png" width="740" height="740" alt="QR code for Wearwise Web">
+    <a href="https://wearwise-test.onrender.com/" target="_blank" rel="noopener">Open Wearwise directly</a>
+  </dialog>
+  <script src="phone-guide.js?v=qr" defer></script>
 </body>
 </html>
