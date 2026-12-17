@@ -617,3 +617,12 @@ html { scroll-padding-top: var(--masthead-height); }
   .classroom-slide:not([hidden]) { animation: classroom-photo-in .2s ease-out; }
   @keyframes classroom-photo-in { from { opacity: .45; } to { opacity: 1; } }
 }
+
+#copyright .copyright-copy { flex: 1 1 auto; min-width: 0; text-align: center; }
+#copyright .copyright-copy p { margin: 0; font-size: .79rem; line-height: 1.55; }
+#copyright .copyright-copy p + p { margin-top: 3px; font-size: .72rem; }
+@media (max-width: 520px) {
+  #copyright, #copyright > .wrap { flex-direction: column; align-items: flex-start; gap: 8px; }
+  #copyright .copyright-copy { text-align: left; }
+  #copyright > a:last-child { margin-left: 0; }
+}
